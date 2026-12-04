@@ -1,40 +1,96 @@
-# Kunal Kumar Das — Portfolio Website
+# 👨‍💻 Kunal Kumar Das — Personal Portfolio
 
-A responsive, static portfolio inspired by the supplied bright purple, orange and white portfolio reference.
+Welcome to my personal portfolio! This website showcases my academic background, technical skills, projects, certifications, and professional interests as a Computer Science and Engineering student.
 
-## Files
+🌐 **Live Portfolio:** [Visit My Portfolio](https://daskunal012-ai.github.io/Kunal_Das_Portfolio/)
 
-- `index.html` — page content and metadata
-- `style.css` — responsive styling and decorative project mockups
-- `script.js` — mobile navigation, project filters and active navigation state
-- `assets/profile.jpg` — local hero portrait used by the portfolio
-- `assets/profile.svg` — optional stylized avatar alternative
-- `.nojekyll` — keeps GitHub Pages from applying Jekyll processing to the static site
+## 🚀 About Me
 
-## Run locally
+I am Kunal Kumar Das, a final-year B.Tech Computer Science and Engineering student at KIIT University, India.
 
-Open `index.html` in a browser. No build tools or package installation are required.
+I am passionate about technology, software development, Python programming, data analytics, and exploring emerging technologies such as Artificial Intelligence and Machine Learning.
 
-## Personal details included
+I enjoy solving problems, learning new technologies, and building practical projects that provide real-world solutions.
 
-- Education, skills, projects, certificates and contact details
-- Resume, GitHub, LinkedIn and certificate links supplied by the owner
-- Local profile image included with the project so it works when uploaded to GitHub
+## 🛠️ Tech Stack
 
-## Before publishing
+- **Programming Languages:** Python, Java, C, C++, SQL
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Data Analytics:** NumPy, Pandas, Data Analysis
+- **AI & Machine Learning:** Scikit-learn, NLP, Machine Learning
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+- **Core Concepts:** Data Structures, OOP, DBMS, Operating Systems
 
-1. Open `index.html` and check all personal details and links.
-2. Add repository/demo URLs for projects where available. The Phishing Website Detection card currently intentionally does not claim metrics or a repository link.
-3. The Python and Responsive Web Design certificate cards are text-only because individual certificate URLs were not provided. Add links if you have them.
-4. Replace `assets/profile.jpg` with your preferred portrait to update the hero image.
+## 💡 Featured Projects
 
-## Deploy free with GitHub Pages
+### 1. Fake News Detection System
+- Developed a machine learning-based system to identify fake and real news.
+- Used Python, NLP, TF-IDF, and Scikit-learn.
+- Implemented classification models for news prediction.
 
-1. Create a GitHub repository named `portfolio` (or `yourusername.github.io` for a user site).
-2. Upload `index.html`, `style.css`, `script.js`, `README.md` and the `assets` folder to the repository root.
-3. Open repository **Settings → Pages**.
-4. Under Build and deployment, select **Deploy from a branch**.
-5. Choose `main` and `/ (root)`, then save.
-6. Wait for GitHub Pages to publish and open the URL shown on the Pages settings screen.
+### 2. Bio Beat AI
+- Developed an AI-based health analysis and disease prediction application.
+- Used Python, Pandas, NumPy, Scikit-learn, and Streamlit.
+- Implemented symptom extraction and prediction features.
 
-The contact form sends messages through EmailJS from the browser. The EmailJS public key is visible in `script.js` by design; do not put a private key or other secret in the front-end. The EmailJS template should use the form field names `name`, `email`, `subject` and `message`. Direct email links remain available as an alternative.
+### 3. Phishing Website Detection
+- Developed a project focused on identifying potentially malicious websites.
+- Explored website features and detection techniques.
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech) — Computer Science and Engineering**  
+Kalinga Institute of Industrial Technology (KIIT), India.
+
+## 📜 Certifications
+
+- Generative AI — Coursera
+- AICTE | IBM SkillsBuild Academic Internship in Data Analytics with AI
+- Python Certification
+- Responsive Web Design Certification
+
+## 🌐 Connect With Me
+
+- **Portfolio:** [Visit My Portfolio](https://daskunal012-ai.github.io/Kunal_Das_Portfolio/)
+- **GitHub:** [github.com/daskunal012-ai](https://github.com/daskunal012-ai)
+- **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/kunal-kumar-das/)
+- **LeetCode:** [View My LeetCode Profile](https://leetcode.com/u/Kunal_Das11/)
+- **Email:** [das.kunal0047@gmail.com](mailto:das.kunal0047@gmail.com)
+
+## ⚙️ Technologies Used to Build This Portfolio
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+- GitHub Pages
+
+## 📂 Project Structure
+
+```text
+Portfolio/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── .nojekyll
+│
+└── assets/
+    ├── profile.jpg
+    └── profile.svg
+```
+
+## 💻 Run Locally
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/daskunal012-ai/Kunal_Das_Portfolio.git
+```
+
+
+⭐ Thank you for visiting my portfolio!
+
+**Kunal Kumar Das**  
+*Computer Science & Engineering | Aspiring Software Developer*
