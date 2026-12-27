@@ -51,7 +51,7 @@
         `Subject: ${formData.get('subject')}`,
         `Message: ${formData.get('message')}`
       ].join('\n');
-      const whatsappUrl = `https://wa.me/917482898422?text=${encodeURIComponent(message)}`;
+      const whatsappUrl = `https://wa.me/9779744907807?text=${encodeURIComponent(message)}`;
       const whatsappWindow = window.open(whatsappUrl, '_blank');
 
       if (!whatsappWindow) {
