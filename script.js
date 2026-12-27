@@ -1,8 +1,4 @@
-) => {
-  const emailJsPublicKey = 'LMvZNJqNR1snmfiM1';
-  const emailJsServiceId = 'service_c49vb1g';
-  const emailJsTemplateId = 'template_rnpg3bf';
-
+(() => {
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.nav');
   const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
@@ -43,43 +39,29 @@
 
   const contactForm = document.querySelector('.contact-form');
   if (contactForm) {
-    const submitButton = contactForm.querySelector('button[type="submit"]');
-    const submitLabel = submitButton?.querySelector('.button-label');
     const status = contactForm.querySelector('.form-status');
 
-    if (typeof emailjs !== 'undefined') {
-      emailjs.init({ publicKey: emailJsPublicKey });
-    }
-
-    contactForm.addEventListener('submit', async event => {
+    contactForm.addEventListener('submit', event => {
       event.preventDefault();
-      if (submitButton) submitButton.disabled = true;
-      if (submitLabel) submitLabel.textContent = 'Sending…';
+      const formData = new FormData(contactForm);
+      const message = [
+        "Hi Kunal, I'd like to connect.",
+        `Name: ${formData.get('name')}`,
+        `Email: ${formData.get('email')}`,
+        `Subject: ${formData.get('subject')}`,
+        `Message: ${formData.get('message')}`
+      ].join('\n');
+      const whatsappUrl = `https://wa.me/917482898422?text=${encodeURIComponent(message)}`;
+      const whatsappWindow = window.open(whatsappUrl, '_blank');
+
+      if (!whatsappWindow) {
+        window.location.assign(whatsappUrl);
+        return;
+      }
+      whatsappWindow.opener = null;
       if (status) {
         status.hidden = false;
-        status.textContent = 'Sending your message…';
-        status.dataset.state = 'pending';
-      }
-
-      try {
-        if (typeof emailjs === 'undefined') {
-          throw new Error('EmailJS did not load. Check the network connection and try again.');
-        }
-        await emailjs.sendForm(emailJsServiceId, emailJsTemplateId, contactForm);
-        contactForm.reset();
-        if (status) {
-          status.textContent = 'Thanks! Your message has been sent.';
-          status.dataset.state = 'success';
-        }
-      } catch (error) {
-        console.error('EmailJS failed to send the contact form.', error);
-        if (status) {
-          status.textContent = 'Sorry, your message could not be sent. Please try again or email me directly.';
-          status.dataset.state = 'error';
-        }
-      } finally {
-        if (submitButton) submitButton.disabled = false;
-        if (submitLabel) submitLabel.textContent = 'Send message';
+        status.textContent = 'WhatsApp opened with your message. Review it and tap Send.';
       }
     });
   }
